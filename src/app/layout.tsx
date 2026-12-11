@@ -34,11 +34,11 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
-  themeColor: '#042323',
+  themeColor: '#ffffff',
 };
 
-// Apply the saved theme before first paint so light-mode visitors don't see a dark flash.
-const themeScript = `try{var t=localStorage.getItem('fiam-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}`;
+// Light is the default. Apply a saved dark choice before first paint so those visitors don't see a light flash.
+const themeScript = `try{if(localStorage.getItem('fiam-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

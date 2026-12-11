@@ -12,8 +12,8 @@
 
 .bar { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
 
-.brand { display: flex; align-items: center; color: #ffffff; }
-:global(:root[data-theme='light']) .brand { color: var(--green-darker); }
+.brand { display: flex; align-items: center; color: var(--green-darker); }
+:global(:root[data-theme='dark']) .brand { color: #ffffff; }
 .brand svg { height: 28px; width: auto; display: block; }
 
 .links { display: flex; gap: 30px; font-size: 15px; color: var(--ink-2); }
@@ -39,9 +39,9 @@
 .toggle:active { transform: scale(0.94); }
 .toggle:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
 .toggle svg { width: 20px; height: 20px; grid-area: 1 / 1; transition: transform 0.45s var(--ease), opacity 0.3s; }
-.sun { opacity: 0; transform: rotate(-90deg) scale(0.6); }
-:global(:root[data-theme='light']) .sun { opacity: 1; transform: none; }
-:global(:root[data-theme='light']) .moon { opacity: 0; transform: rotate(90deg) scale(0.6); }
+.moon { opacity: 0; transform: rotate(90deg) scale(0.6); }
+:global(:root[data-theme='dark']) .moon { opacity: 1; transform: none; }
+:global(:root[data-theme='dark']) .sun { opacity: 0; transform: rotate(-90deg) scale(0.6); }
 
 /* ---------- mobile menu ---------- */
 .menuBtn {

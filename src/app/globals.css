@@ -14,7 +14,7 @@
   font-display: swap;
 }
 
-/* Tokens from Fiam UI v1.0. Dark is the default; light is opt-in via the nav toggle (data-theme on <html>). */
+/* Tokens from Fiam UI v1.0. Light is the default; dark is opt-in via the nav toggle (data-theme on <html>). */
 :root {
   --green: #53bc7b;
   --green-2: #5ac483;
@@ -30,55 +30,7 @@
   --error: #bc5355;
   --danger-bg: #4c1f1f;
 
-  /* dark (default) */
-  --bg: #042323;
-  --band: #062c2b;
-  --card: #0b3532;
-  --card-2: #0b3532;
-  --ink: #ffffff;
-  --ink-2: #d3e2de;
-  --muted: #9fb8b2;
-  --line: rgba(255, 255, 255, 0.09);
-  --btn-dark: #53bc7b;
-  --btn-dark-ink: #042323;
-  --btn-soft: #1f4c44;
-  --btn-soft-ink: #ffffff;
-  --glow-a: rgba(83, 188, 123, 0.3);
-  --glow-b: rgba(143, 222, 173, 0.1);
-  --ring: rgba(143, 222, 173, 0.1);
-  --nav-bg: rgba(4, 35, 35, 0.78);
-  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 16px 36px -14px rgba(0, 0, 0, 0.6);
-  --cta-a: #0b3532;
-  --cta-b: #105455;
-  --cta-ink: #ffffff;
-  --toggle-bg: #0b3532;
-  --toggle-ink: #8fdead;
-  --cta-btn2: #ffffff;
-  --cta-btn2-ink: #042323;
-  --band-bg: #8fdead;
-  --band-ink: #042323;
-  --band-muted: #1f4c44;
-  --foot-bg: #021716;
-  --foot-ink: #ffffff;
-  --foot-muted: #9fb8b2;
-  --ph-bg: #f1f1f1;
-  --ph-card: #ffffff;
-  --ph-ink: #000909;
-  --ph-muted: #7f7f7f;
-  --ph-line: #ebedf0;
-  --ph-frame: #0b1716;
-
-  --font: 'Product Sans', 'Google Sans', Figtree, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --r: 10px;
-  --r-lg: 20px;
-  --r-xl: 28px;
-  --w: 1180px;
-  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
-  color-scheme: dark;
-}
-
-/* light: white with a touch of Fiam green */
-:root[data-theme='light'] {
+  /* light (default): white with a touch of Fiam green */
   --bg: #ffffff;
   --band: #f5faf7;
   --card: #ffffff;
@@ -103,8 +55,56 @@
   --toggle-ink: #105455;
   --cta-btn2: #53bc7b;
   --cta-btn2-ink: #042323;
+  --band-bg: #8fdead;
+  --band-ink: #042323;
+  --band-muted: #1f4c44;
   --foot-bg: #042323;
+  --foot-ink: #ffffff;
+  --foot-muted: #9fb8b2;
+  --ph-bg: #f1f1f1;
+  --ph-card: #ffffff;
+  --ph-ink: #000909;
+  --ph-muted: #7f7f7f;
+  --ph-line: #ebedf0;
+  --ph-frame: #0b1716;
+
+  --font: 'Product Sans', 'Google Sans', Figtree, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --r: 10px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --w: 1180px;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
   color-scheme: light;
+}
+
+/* dark */
+:root[data-theme='dark'] {
+  --bg: #042323;
+  --band: #062c2b;
+  --card: #0b3532;
+  --card-2: #0b3532;
+  --ink: #ffffff;
+  --ink-2: #d3e2de;
+  --muted: #9fb8b2;
+  --line: rgba(255, 255, 255, 0.09);
+  --btn-dark: #53bc7b;
+  --btn-dark-ink: #042323;
+  --btn-soft: #1f4c44;
+  --btn-soft-ink: #ffffff;
+  --glow-a: rgba(83, 188, 123, 0.3);
+  --glow-b: rgba(143, 222, 173, 0.1);
+  --ring: rgba(143, 222, 173, 0.1);
+  --nav-bg: rgba(4, 35, 35, 0.78);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 16px 36px -14px rgba(0, 0, 0, 0.6);
+  --cta-a: #0b3532;
+  --cta-b: #105455;
+  --cta-ink: #ffffff;
+  --toggle-bg: #0b3532;
+  --toggle-ink: #8fdead;
+  --cta-btn2: #ffffff;
+  --cta-btn2-ink: #042323;
+  --foot-bg: #021716;
+  color-scheme: dark;
 }
 
 *,

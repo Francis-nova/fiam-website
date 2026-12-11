@@ -9,10 +9,10 @@ import u from './ui.module.css';
 import s from './SiteNav.module.css';
 
 function ThemeToggle() {
-  const [light, setLight] = useState(false);
+  const [light, setLight] = useState(true);
 
   // The pre-paint script in layout.tsx already applied the saved theme; just sync the label.
-  useEffect(() => setLight(document.documentElement.getAttribute('data-theme') === 'light'), []);
+  useEffect(() => setLight(document.documentElement.getAttribute('data-theme') !== 'dark'), []);
 
   function toggle() {
     const next = light ? 'dark' : 'light';
