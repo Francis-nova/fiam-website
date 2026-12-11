@@ -35,6 +35,7 @@ const nextConfig = {
   trailingSlash: true,
   poweredByHeader: false,
   images: { unoptimized: true },
+  experimental: { agentUpgrade: 'security' },
   // Serve the generated sitemap (src/app/sitemap.ts) at /sitemap as well as /sitemap.xml.
   async rewrites() {
     return [{ source: '/sitemap/', destination: '/sitemap.xml' }];
