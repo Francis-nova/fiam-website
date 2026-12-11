@@ -8,7 +8,7 @@ import { Phone } from '@/components/Phone';
 import { PostCard } from '@/components/blog/BlogParts';
 import b from '@/components/blog/blog.module.css';
 import { posts } from '@/content/blog';
-import { GooglePlayButton, WaitlistButton } from '@/components/StoreButtons';
+import { AppStoreButton, GooglePlayButton } from '@/components/StoreButtons';
 import u from '@/components/ui.module.css';
 import { SecurityTabs } from './SecurityTabs';
 import s from './home.module.css';
@@ -92,7 +92,7 @@ function Hero() {
           </p>
           <div className={u.ctaRow}>
             <GooglePlayButton />
-            <WaitlistButton />
+            <AppStoreButton />
           </div>
         </div>
 
@@ -570,8 +570,8 @@ const faqs = [
     a: 'Tiers set how much you can move each day. You start on Tier 1 and unlock higher limits by verifying more of your identity in the app.',
   },
   {
-    q: 'When is Fiam coming to iPhone?',
-    a: "Soon. Join the waitlist and you'll get one email when Fiam reaches the App Store, plus early access to crypto.",
+    q: 'Is Fiam on iPhone?',
+    a: 'Yes. Fiam is free on the App Store for iPhone and on Google Play for Android.',
   },
   { q: 'Who runs Fiam?', a: `Fiam is a product of Awuya Digital Limited, ${site.address}.` },
 ];
@@ -616,14 +616,11 @@ function FinalCta() {
       <div className={u.wrap}>
         <div className={s.ctacard} data-rv>
           <div className={s.txt}>
-            <h2>Free on Android. iPhone is next.</h2>
-            <p>
-              Download Fiam from Google Play today. On iPhone? Join the waitlist for one email when we reach the App
-              Store, plus early crypto access.
-            </p>
+            <h2>Free on Android and iPhone.</h2>
+            <p>Download Fiam from Google Play or the App Store today.</p>
             <div className={`${u.ctaRow} ${s.ctaRow}`}>
               <GooglePlayButton />
-              <WaitlistButton tone="green" className={s.ctaBtn2} />
+              <AppStoreButton tone="green" className={s.ctaBtn2} />
             </div>
           </div>
           <div className={s.ph}>

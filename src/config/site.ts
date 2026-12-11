@@ -11,6 +11,7 @@ export const site = {
   address: 'Ikeja Town Square, Obafemi Awolowo Wy, Ikeja, 101233, Lagos',
 
   playStoreUrl: 'https://play.google.com/store/apps/details?id=com.usefiam',
+  appStoreUrl: 'https://apps.apple.com/ng/app/fiam-finance/id6830374427',
 };
 
 /** Fiam's social profiles, shown in the footer and on the contact page. */

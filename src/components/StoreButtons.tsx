@@ -13,13 +13,17 @@ export function GooglePlayButton({ className = '' }: { className?: string }) {
   );
 }
 
-/** Opens the iPhone waitlist dialog (see WaitlistDialog); falls back to the home page CTA without JS. */
-export function WaitlistButton({ tone = 'soft', className = '' }: { tone?: 'soft' | 'green'; className?: string }) {
+export function AppStoreButton({ tone = 'soft', className = '' }: { tone?: 'soft' | 'green'; className?: string }) {
   return (
-    <a className={`${u.btn} ${tone === 'green' ? u.btnGreen : u.btnSoft} ${className}`} href="/#get" data-waitlist>
+    <a
+      className={`${u.btn} ${tone === 'green' ? u.btnGreen : u.btnSoft} ${className}`}
+      href={site.appStoreUrl}
+      target="_blank"
+      rel="noopener"
+    >
       <Glyph name="apple" />
       <span className={u.stack}>
-        <small>iPhone</small>Join the waitlist
+        <small>Download on the</small>App Store
       </span>
     </a>
   );
