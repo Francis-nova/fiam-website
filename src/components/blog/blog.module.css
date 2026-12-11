@@ -290,6 +290,7 @@ a.eyebrow:hover { border-color: var(--green); }
 }
 .cta b { font-size: 22px; display: block; margin-bottom: 4px; }
 .cta p { font-size: 16px; opacity: 0.8; max-width: 420px; }
+.ctaBtns { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* ---------- related + topic footer ---------- */
 .related { background: var(--band); border-top: 1px solid var(--line); padding-block: clamp(48px, 6vw, 80px); }

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: '%s · Fiam Finance',
   },
   description:
-    'Get your own account number, fund from any bank and send to anyone in Nigeria, with every transfer protected by your PIN. Free on Android.',
+    'Get your own account number, fund from any bank and send to anyone in Nigeria, with every transfer protected by your PIN. Free on Android and iPhone.',
   applicationName: site.name,
   publisher: 'Awuya Digital Limited',
   category: 'finance',

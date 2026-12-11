@@ -8,7 +8,7 @@ export type Block =
   | { type: 'h3'; text: string }
   | { type: 'ul'; items: string[] }
   | { type: 'ol'; items: string[] }
-  | { type: 'callout'; title: string; text: string }
+  | { type: 'callout'; title: string; text?: string; items?: string[] }
   | { type: 'quote'; text: string; cite: string }
   | { type: 'table'; head: string[]; rows: string[][] };
 
@@ -30,4 +30,6 @@ export type Post = {
   updated: string;
   body: Block[];
   faqs: { q: string; a: string }[];
+  /** The post is about the Fiam app itself: adds MobileApplication structured data. */
+  aboutApp?: boolean;
 };

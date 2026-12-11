@@ -71,9 +71,20 @@ export function ArticleBody({ blocks }: { blocks: Block[] }) {
             return (
               <aside key={i} className={s.callout}>
                 <span className={s.calloutTitle}>{b.title}</span>
-                <p>
-                  <Inline text={b.text} />
-                </p>
+                {b.text && (
+                  <p>
+                    <Inline text={b.text} />
+                  </p>
+                )}
+                {b.items && (
+                  <ul>
+                    {b.items.map((t, j) => (
+                      <li key={j}>
+                        <Inline text={t} />
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </aside>
             );
           case 'quote':

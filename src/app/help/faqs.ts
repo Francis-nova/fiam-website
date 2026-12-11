@@ -9,13 +9,13 @@ export const groups: { id: string; title: string; icon: IconName; items: QA[] }[
     items: [
       {
         q: 'How do I open an account?',
-        a: 'Download Fiam from Google Play, sign up with your phone number, verify with the code we send and set your PIN. It takes a few minutes.',
+        a: 'Download Fiam from Google Play or the App Store, sign up with your phone number, verify with the code we send and set your PIN. It takes a few minutes.',
       },
       {
         q: 'How do I get my account number?',
         a: 'Your personal account number is created as soon as you sign up. Find it on the Fund screen, where you can copy or share it.',
       },
-      { q: 'Is there an iPhone app?', a: "Not yet. Join the waitlist on our home page and we'll email you when it launches." },
+      { q: 'Is there an iPhone app?', a: 'Yes. Fiam is free on the App Store for iPhone and on Google Play for Android.' },
     ],
   },
   {

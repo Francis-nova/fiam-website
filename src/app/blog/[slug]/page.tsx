@@ -2,13 +2,13 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { JsonLd } from '@/components/JsonLd';
-import { GooglePlayButton } from '@/components/StoreButtons';
+import { AppStoreButton, GooglePlayButton } from '@/components/StoreButtons';
 import { ArticleBody } from '@/components/blog/ArticleBody';
 import { AuthorBox, Breadcrumbs, PostMeta, RelatedPosts, TopicFooter } from '@/components/blog/BlogParts';
 import s from '@/components/blog/blog.module.css';
 import { getPost, getTopic, isoDateTime, postPath, posts, relatedPosts, topicPath, wordCount } from '@/content/blog';
 import { author } from '@/content/blog/author';
-import { abs, authorLd, breadcrumbLd, faqLd, pageMetadata } from '@/lib/seo';
+import { abs, authorLd, breadcrumbLd, faqLd, mobileAppLd, pageMetadata } from '@/lib/seo';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -67,7 +67,9 @@ export default async function ArticlePage({ params }: Props) {
             author: authorLd,
             publisher: { '@id': abs('/#organization') },
             isPartOf: { '@id': abs('/blog/#blog') },
+            ...(post.aboutApp && { about: { '@id': abs('/#app') } }),
           },
+          ...(post.aboutApp ? [mobileAppLd] : []),
           breadcrumbLd([
             { name: 'Blog', path: '/blog/' },
             { name: topic.name, path: topicPath(topic.id) },
@@ -124,9 +126,12 @@ export default async function ArticlePage({ params }: Props) {
             <aside className={s.cta}>
               <div>
                 <b>Move naira with less worry</b>
-                <p>Your own account number, transfers to any Nigerian bank and a PIN on every payment. Free on Android.</p>
+                <p>Your own account number, transfers to any Nigerian bank and a PIN on every payment. Free on Android and iPhone.</p>
               </div>
-              <GooglePlayButton />
+              <div className={s.ctaBtns}>
+                <GooglePlayButton />
+                <AppStoreButton />
+              </div>
             </aside>
           </article>
         </div>

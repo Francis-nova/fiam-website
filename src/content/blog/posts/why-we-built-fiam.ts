@@ -10,7 +10,7 @@ export const whyWeBuiltFiam: Post = {
   topic: 'inside-fiam',
   keywords: ['Fiam founders', 'who owns Fiam', 'Awuya Digital', 'Godwin Awuya', 'Francis Awuya', 'Nigerian fintech', 'bank account fraud'],
   published: '2026-10-27',
-  updated: '2026-10-27',
+  updated: '2026-12-11',
   body: [
     { type: 'h2', id: 'the-call', text: 'The call that never should have happened' },
     {
@@ -154,7 +154,7 @@ export const whyWeBuiltFiam: Post = {
     { type: 'h2', id: 'whats-next', text: "What's next for Fiam" },
     {
       type: 'p',
-      text: 'Fiam is live on Android today, and the iPhone app is coming soon. Anyone can [join the iPhone waitlist](/#get) for early access.',
+      text: 'Fiam is live on Android and, since December 2026, [on iPhone too](/blog/fiam-now-on-iphone-app-store/). Both apps are free.',
     },
     {
       type: 'p',
@@ -189,7 +189,7 @@ export const whyWeBuiltFiam: Post = {
     },
     {
       q: 'Is Fiam available on iPhone?',
-      a: 'Fiam is on Android now and the iPhone app is coming soon. You can join the waitlist on the Fiam website for early access.',
+      a: 'Yes. Fiam is free on the App Store for iPhone and on Google Play for Android.',
     },
     {
       q: 'Will Fiam support crypto?',

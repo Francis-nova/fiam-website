@@ -10,7 +10,7 @@ export const usdtNetworks: Post = {
   topic: 'crypto',
   keywords: ['USDT', 'TRC20', 'ERC20', 'BEP20', 'USDT to naira', 'crypto fees', 'wrong network'],
   published: '2026-10-25',
-  updated: '2026-10-25',
+  updated: '2026-12-11',
   body: [
     {
       type: 'p',
@@ -84,7 +84,7 @@ export const usdtNetworks: Post = {
     {
       type: 'callout',
       title: 'Crypto in Fiam (coming soon)',
-      text: "Fiam will let you deposit and pay out USDT on TRC-20 and ERC-20, plus BTC and ETH, with balances shown in naira at live rates. Every payout shows the network fee and arrival time before you confirm, and we check the address format matches the network. [Join the waitlist](/crypto/).",
+      text: "Fiam will let you send, receive, hold and convert USDT on TRC-20 and ERC-20, plus USDC, with balances shown in naira at live rates ([see what's coming](/blog/usdt-usdc-stablecoins-coming-to-fiam/)). Every payout shows the network fee and arrival time before you confirm, and we check the address format matches the network. [Join the waitlist](/crypto/).",
     },
   ],
   faqs: [

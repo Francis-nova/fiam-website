@@ -10,7 +10,7 @@ export const openAccount: Post = {
   topic: 'accounts-and-limits',
   keywords: ['open Fiam account', 'open account online Nigeria', 'account number', 'BVN', 'account tiers', 'transaction PIN', 'KYC'],
   published: '2026-10-27',
-  updated: '2026-10-27',
+  updated: '2026-12-11',
   body: [
     {
       type: 'p',
@@ -29,7 +29,7 @@ export const openAccount: Post = {
     {
       type: 'ul',
       items: [
-        '**An Android phone.** Fiam is on Google Play now. The iPhone app is coming; you can [join the waitlist](/#get) to hear the day it launches.',
+        '**An Android phone or iPhone.** Fiam is free on Google Play and, [now on iPhone](/blog/fiam-now-on-iphone-app-store/), on the App Store.',
         "**Your phone number, with the SIM in the phone.** We text a one-time code to it.",
         '**Your BVN (Bank Verification Number).** Forgotten it? Dial *565*0# from the phone number linked to it.',
         '**Your email address,** plus your full name and date of birth **exactly as they appear on your BVN record.**',
@@ -41,7 +41,7 @@ export const openAccount: Post = {
     {
       type: 'ol',
       items: [
-        '**Download Fiam from Google Play.** Search "Fiam Finance", or use the [Get the app](/#get) button on our home page so you know you have the real one.',
+        '**Download Fiam from Google Play or the App Store.** Search "Fiam Finance", or use the [Get the app](/#get) button on our home page so you know you have the real one.',
         '**Enter your phone number.** We send a one-time code by SMS. Type it in to confirm the number is yours. Never share this code with anyone, including anyone claiming to be from Fiam.',
         '**Add your details:** full name, email address and date of birth. Type them the way they appear on your BVN record, including the order of your names.',
         "**Verify with your BVN.** Enter your 11-digit BVN. We check it against your details; this is what confirms you are who you say you are, and it's why your account is protected.",
@@ -119,7 +119,7 @@ export const openAccount: Post = {
     { type: 'h2', id: 'summary', text: 'The short version' },
     {
       type: 'p',
-      text: "Download Fiam from Google Play, verify your phone number, add your details exactly as they appear on your BVN record, verify your BVN, then create a passcode and a 4-digit PIN. Your account number is ready straight away. Fund it free from any Nigerian bank, and upgrade your tier when you need higher limits.",
+      text: "Download Fiam from Google Play or the App Store, verify your phone number, add your details exactly as they appear on your BVN record, verify your BVN, then create a passcode and a 4-digit PIN. Your account number is ready straight away. Fund it free from any Nigerian bank, and upgrade your tier when you need higher limits.",
     },
   ],
   faqs: [
@@ -137,7 +137,7 @@ export const openAccount: Post = {
     },
     {
       q: 'Is there a Fiam app for iPhone?',
-      a: 'Not yet. Fiam is on Android now and the iPhone app is coming. Join the waitlist on our home page to get an email the day it launches.',
+      a: 'Yes. Fiam is free on the App Store for iPhone and on Google Play for Android.',
     },
     {
       q: 'Why did my BVN verification fail?',

@@ -4,6 +4,7 @@ import { site } from '@/config/site';
 import { JsonLd } from '@/components/JsonLd';
 import { faqLd, mobileAppLd, pageMetadata, webPageLd } from '@/lib/seo';
 import { Glyph, Logo } from '@/components/Glyph';
+import { Icon } from '@/components/Icon';
 import { Phone } from '@/components/Phone';
 import { PostCard } from '@/components/blog/BlogParts';
 import b from '@/components/blog/blog.module.css';
@@ -15,7 +16,7 @@ import s from './home.module.css';
 
 const title = 'Fiam: Naira Wallet & Instant Bank Transfers in Nigeria';
 const description =
-  'Get your own account number, fund from any Nigerian bank and send money to any bank in seconds, with every transfer protected by your PIN. Free on Android.';
+  'Get your own account number, fund from any Nigerian bank and send money to any bank in seconds, with every transfer protected by your PIN. Free on Android and iPhone.';
 
 export const metadata: Metadata = pageMetadata({
   title,
@@ -80,7 +81,7 @@ function Hero() {
         <div className={`${u.secHead} ${s.heroHead}`}>
           <span className={u.eyebrow}>
             <span className={u.dot} />
-            Now on Android
+            Now on Android & iPhone
           </span>
           <h1>
             Your naira, calm <br />
@@ -310,8 +311,7 @@ function QrPattern() {
 
 const coins = [
   { sym: '₮', bg: '#26A17B', name: 'Tether', code: 'USDT', ngn: '₦158,400', amt: '100.00 USDT' },
-  { sym: '₿', bg: '#F7931A', name: 'Bitcoin', code: 'BTC', ngn: '₦176,200', amt: '0.0012 BTC' },
-  { sym: 'Ξ', bg: '#627EEA', name: 'Ethereum', code: 'ETH', ngn: '₦78,280', amt: '0.014 ETH' },
+  { sym: '$', bg: '#2775CA', name: 'USD Coin', code: 'USDC', ngn: '₦79,200', amt: '50.00 USDC' },
 ];
 
 function Crypto() {
@@ -323,10 +323,10 @@ function Crypto() {
           <span className={`${u.eyebrow} ${s.cbandEyebrow}`}>
             <span className={u.soon}>Soon</span>Crypto
           </span>
-          <h2>Crypto, counted in naira</h2>
+          <h2>Dollar stablecoins, counted in naira</h2>
           <p>
-            Deposit and pay out USDT, BTC and ETH. Balances show in naira at live rates, and every payout shows its fee
-            and arrival time before you confirm.
+            Send, receive, hold and convert USDT and USDC. Balances show in naira at live rates, and every conversion
+            and payout shows its rate and fee before you confirm.
           </p>
         </div>
         <div className={s.cstage}>
@@ -372,7 +372,7 @@ function Crypto() {
                     Live rate
                   </span>
                 </div>
-                <div className={`${s.amt} ${u.num}`}>₦412,880.00</div>
+                <div className={`${s.amt} ${u.num}`}>₦237,600.00</div>
               </div>
               {coins.map((c) => (
                 <div key={c.code} className={s.coin}>
@@ -389,18 +389,24 @@ function Crypto() {
                   </span>
                 </div>
               ))}
-              <div className={s.acts} style={{ gridTemplateColumns: '1fr 1fr' }}>
+              <div className={s.acts} style={{ gridTemplateColumns: '1fr 1fr 1fr' }}>
                 <span className={s.act}>
                   <i className={s.p}>
                     <Glyph name="down" />
                   </i>
-                  Deposit
+                  Receive
+                </span>
+                <span className={s.act}>
+                  <i>
+                    <Icon name="solar:square-transfer-horizontal-bold" size={17} />
+                  </i>
+                  Convert
                 </span>
                 <span className={s.act}>
                   <i>
                     <Glyph name="up" />
                   </i>
-                  Pay out
+                  Send
                 </span>
               </div>
             </div>
@@ -555,7 +561,7 @@ function Guides() {
 const faqs = [
   {
     q: 'How do I get a Fiam account number?',
-    a: 'Download Fiam on Android and sign up. Your personal account number is created for you, and you can fund it from any Nigerian bank right away.',
+    a: 'Download Fiam on Android or iPhone and sign up. Your personal account number is created for you, and you can fund it from any Nigerian bank right away.',
   },
   {
     q: 'Which banks can I send money to?',

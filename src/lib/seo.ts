@@ -79,7 +79,7 @@ export const organizationLd = {
   contactPoint: [
     { '@type': 'ContactPoint', contactType: 'customer support', email: 'hello@usefiam.com', areaServed: 'NG', availableLanguage: 'English' },
   ],
-  sameAs: [site.playStoreUrl, ...socialLinks.map((l) => l.href)],
+  sameAs: [site.playStoreUrl, site.appStoreUrl, ...socialLinks.map((l) => l.href)],
 };
 
 /** Byline for blog articles. */
@@ -106,12 +106,15 @@ export const websiteLd = {
 export const mobileAppLd = {
   '@context': 'https://schema.org',
   '@type': 'MobileApplication',
+  '@id': abs('/#app'),
   name: 'Fiam',
-  operatingSystem: 'Android',
+  alternateName: 'Fiam Finance',
+  operatingSystem: 'Android, iOS',
   applicationCategory: 'FinanceApplication',
   description: 'A naira wallet with its own account number. Fund from any Nigerian bank, send to any bank and track every transaction.',
   url: site.url,
-  downloadUrl: site.playStoreUrl,
+  downloadUrl: [site.playStoreUrl, site.appStoreUrl],
+  installUrl: [site.playStoreUrl, site.appStoreUrl],
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'NGN' },
   publisher: { '@id': orgId },
 };

@@ -10,6 +10,7 @@ const require = createRequire(import.meta.url);
 const ICONS = [
   'cryptocurrency-color:btc',
   'cryptocurrency-color:eth',
+  'cryptocurrency-color:usdc',
   'cryptocurrency-color:usdt',
   'logos:google-play-icon',
   'mdi:apple',

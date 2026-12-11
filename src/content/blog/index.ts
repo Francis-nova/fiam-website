@@ -9,6 +9,8 @@ import { openAccount } from './posts/open-a-fiam-account';
 import { whyWeBuiltFiam } from './posts/why-we-built-fiam';
 import { reportFraud } from './posts/report-fraudulent-transaction';
 import { tier3Limit } from './posts/tier-3-account-limit';
+import { fiamOnIphone } from './posts/fiam-on-iphone';
+import { stablecoinsComing } from './posts/stablecoins-coming-to-fiam';
 
 export type { Block, Post, TopicId } from './types';
 
@@ -45,7 +47,7 @@ export const topics: Topic[] = [
     id: 'crypto',
     name: 'Crypto',
     title: 'Crypto, counted in naira',
-    description: 'Stablecoins, networks and fees: the basics you need before you move USDT, BTC or ETH.',
+    description: 'Stablecoins, networks and fees: the basics you need before you send, hold or convert USDT and USDC.',
   },
   {
     id: 'inside-fiam',
@@ -57,7 +59,7 @@ export const topics: Topic[] = [
 ];
 
 /** Newest first. */
-export const posts: Post[] = [sendMoney, wrongAccount, fakeAlert, protectAccount, accountTiers, usdtNetworks, openAccount, whyWeBuiltFiam, reportFraud, tier3Limit].sort((a, b) =>
+export const posts: Post[] = [sendMoney, wrongAccount, fakeAlert, protectAccount, accountTiers, usdtNetworks, openAccount, whyWeBuiltFiam, reportFraud, tier3Limit, fiamOnIphone, stablecoinsComing].sort((a, b) =>
   b.published.localeCompare(a.published),
 );
 
@@ -87,7 +89,7 @@ function blockText(b: Block): string {
     case 'ol':
       return b.items.join(' ');
     case 'callout':
-      return `${b.title} ${b.text}`;
+      return [b.title, b.text ?? '', ...(b.items ?? [])].join(' ');
     case 'quote':
       return `${b.text} ${b.cite}`;
     case 'table':

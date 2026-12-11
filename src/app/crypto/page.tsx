@@ -9,34 +9,34 @@ import { WaitlistForm } from '@/components/WaitlistForm';
 import x from '@/components/sections.module.css';
 import s from './crypto.module.css';
 
-const title = 'USDT, BTC & ETH Wallet in Naira (Soon)';
+const title = 'USDT & USDC Wallet, Convert to Naira (Soon)';
 const description =
-  'Deposit and pay out USDT, BTC and ETH in the same wallet as your naira. See balances at live naira rates and every fee before you confirm. Join the waitlist.';
+  'Send, receive, hold and convert USDT and USDC to naira in the same wallet as your naira. Live naira rates and every fee shown before you confirm.';
 
 export const metadata: Metadata = pageMetadata({
   title,
   description,
   path: '/crypto/',
-  keywords: ['USDT to naira', 'crypto wallet Nigeria', 'sell USDT in Nigeria', 'BTC to naira', 'TRC20 USDT wallet'],
+  keywords: ['USDT to naira', 'USDC to naira', 'convert USDT to naira', 'stablecoin wallet Nigeria', 'sell USDT in Nigeria', 'TRC20 USDT wallet'],
 });
 
-type Coin = 'usdt' | 'btc' | 'eth';
+type Coin = 'usdt' | 'usdc';
 const coinIcon = (c: Coin) => `cryptocurrency-color:${c}` as IconName;
 
 const heroCoins: { c: Coin; name: string; detail: string }[] = [
-  { c: 'usdt', name: 'Tether', detail: 'USDT · TRC-20 and ERC-20' },
-  { c: 'btc', name: 'Bitcoin', detail: 'BTC · Bitcoin network' },
-  { c: 'eth', name: 'Ethereum', detail: 'ETH · Ethereum network' },
+  { c: 'usdt', name: 'Tether', detail: 'USDT · Dollar stablecoin by Tether' },
+  { c: 'usdc', name: 'USD Coin', detail: 'USDC · Dollar stablecoin by Circle' },
 ];
 
 const abilities: { icon: IconName; title: string; body: string }[] = [
-  { icon: 'solar:qr-code-bold', title: 'Deposit', body: 'Get a wallet address and QR code for each asset to receive payments.' },
-  { icon: 'solar:wallet-money-bold', title: 'Hold', body: 'See each balance and its naira value, updated with live rates.' },
-  { icon: 'solar:square-transfer-horizontal-bold', title: 'Pay out', body: 'Send to any external wallet, with the network fee and arrival time shown upfront.' },
+  { icon: 'solar:qr-code-bold', title: 'Receive', body: 'Get a wallet address and QR code for USDT and USDC to receive payments.' },
+  { icon: 'solar:wallet-money-bold', title: 'Hold', body: 'Keep dollar stablecoins next to your naira, with each balance shown at live naira rates.' },
+  { icon: 'solar:square-transfer-horizontal-bold', title: 'Convert', body: 'Swap stablecoins to naira, or naira to stablecoins, with the rate shown before you confirm.' },
+  { icon: 'solar:arrow-up-bold', title: 'Send', body: 'Send to any external wallet, with the network fee and arrival time shown upfront.' },
 ];
 
 const depositSteps = [
-  ['Pick the coin and network', "Choose USDT, BTC or ETH, then the network you're sending on."],
+  ['Pick the coin and network', "Choose USDT or USDC, then the network you're sending on."],
   ['Copy your address or scan the QR', "Paste it into your exchange or wallet's withdraw screen."],
   ['Get credited after confirmation', 'We notify you when it arrives, with its naira value at that moment.'],
 ];
@@ -50,12 +50,19 @@ const payoutSteps: { icon: IconName; title: string; body: string }[] = [
 
 const networks: { c: Coin; sym: string; name: string; label: string; net: string }[] = [
   { c: 'usdt', sym: 'USDT', name: 'Tether', label: 'Networks', net: 'TRC-20, ERC-20' },
-  { c: 'btc', sym: 'BTC', name: 'Bitcoin', label: 'Network', net: 'Bitcoin' },
-  { c: 'eth', sym: 'ETH', name: 'Ethereum', label: 'Network', net: 'Ethereum (ERC-20)' },
+  { c: 'usdc', sym: 'USDC', name: 'USD Coin', label: 'Networks', net: 'Confirmed before launch' },
 ];
 
 const faqs = [
-  { q: 'When does crypto launch?', a: "Soon. Waitlist members get access first and we'll email you the day it opens." },
+  { q: 'When do stablecoins launch?', a: "Soon. Waitlist members get access first and we'll email you the day it opens." },
+  {
+    q: 'What will I be able to do with USDT and USDC?',
+    a: 'Receive them to your own Fiam address, hold them next to your naira, convert them to naira or naira to stablecoins, and send them to any external wallet.',
+  },
+  {
+    q: 'How does converting to naira work?',
+    a: 'Pick how much USDT or USDC to convert and you see the rate and the exact naira amount before you confirm with your PIN. The naira lands in your Fiam balance, ready to spend or send to any Nigerian bank.',
+  },
   {
     q: 'How long does a deposit take?',
     a: 'It depends on the network. Your balance updates once the network confirms the transaction, usually within minutes. The app shows progress as it confirms.',
@@ -80,9 +87,9 @@ export default function CryptoPage() {
         <div className={`${x.wrap} ${x.padHero} ${x.split}`} style={{ gap: 48 }}>
           <div className={`${x.stack} ${x.g20}`}>
             <span className={x.soonPill}>Coming soon</span>
-            <h1 className={x.h1}>Crypto, right next to your naira.</h1>
+            <h1 className={x.h1}>Dollar stablecoins, right next to your naira.</h1>
             <p className={x.lead} style={{ maxWidth: 520 }}>
-              Receive, hold and pay out USDT, BTC and ETH in the same calm wallet. Join the waitlist for early access.
+              Send, receive, hold and convert USDT and USDC in the same calm wallet. Join the waitlist for early access.
             </p>
             <WaitlistForm variant="crypto" buttonLabel="Get early access" success="You're on the list. We'll email {email} first." />
           </div>
@@ -105,7 +112,7 @@ export default function CryptoPage() {
           <h2 className={x.h2} style={{ maxWidth: 640 }}>
             What you&apos;ll be able to do
           </h2>
-          <div className={x.cards}>
+          <div className={x.cards} style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 230px), 1fr))' }}>
             {abilities.map((a) => (
               <div key={a.title} className={x.card}>
                 <Icon name={a.icon} size={28} color="var(--green)" />
@@ -124,9 +131,9 @@ export default function CryptoPage() {
               <Icon name="solar:arrow-down-bold" size={16} color="#53BC7B" />
               DEPOSIT
             </span>
-            <h2 className={x.h2}>Receive crypto from any wallet or exchange.</h2>
+            <h2 className={x.h2}>Receive stablecoins from any wallet or exchange.</h2>
             <p className={x.body}>
-              Every Fiam account gets its own deposit address for each coin and network. Share it, or show the QR code,
+              Every Fiam account gets its own deposit address for USDT and USDC on each network. Share it, or show the QR code,
               and your balance updates once the network confirms.
             </p>
             <ol className={s.steps}>
@@ -157,7 +164,7 @@ export default function CryptoPage() {
               <Icon name="solar:arrow-up-bold" size={16} color="var(--yellow)" />
               PAYOUT
             </span>
-            <h2 className={x.h2}>Send crypto out, with no surprises.</h2>
+            <h2 className={x.h2}>Send stablecoins out, with no surprises.</h2>
             <p className={x.body}>
               Pay out to any external wallet. Before you confirm, you see the network fee, how long it should take, and
               exactly what the recipient will get.
@@ -194,8 +201,9 @@ export default function CryptoPage() {
                 <dl className={s.netRows}>
                   {[
                     [n.label, n.net],
-                    ['Deposit', 'Yes'],
-                    ['Payout', 'Yes'],
+                    ['Receive', 'Yes'],
+                    ['Convert to naira', 'Yes'],
+                    ['Send', 'Yes'],
                   ].map(([k, v]) => (
                     <div key={k} className={s.netRow}>
                       <dt>{k}</dt>
@@ -219,7 +227,7 @@ export default function CryptoPage() {
       <section className={x.gray}>
         <div className={`${x.wrap} ${x.narrow} ${x.pad} ${x.stack} ${x.g32}`}>
           <h2 className={x.h2} style={{ textWrap: 'initial' }}>
-            Crypto questions
+            Stablecoin questions
           </h2>
           <Accordion items={faqs} defaultOpen={0} />
         </div>

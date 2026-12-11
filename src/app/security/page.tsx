@@ -31,7 +31,7 @@ const tips = [
   'Keep your PIN and one-time codes to yourself.',
   "Check the recipient's name on the review screen before you confirm.",
   'Be wary of offers that sound too good, or anyone rushing you to pay.',
-  'Only download Fiam from Google Play or links on this website.',
+  'Only download Fiam from Google Play, the App Store or links on this website.',
 ];
 
 export default function SecurityPage() {
